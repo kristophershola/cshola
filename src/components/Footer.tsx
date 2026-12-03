@@ -63,9 +63,7 @@ export function Footer({ showHeadlineCta = true }: FooterProps) {
           {/* Left: Brand */}
           <div>
             <h2 className="type-h2 leading-[0.95em]">
-              ADIGUN
-              <br />
-              DAVID©
+              SHOLA©
             </h2>
           </div>
 

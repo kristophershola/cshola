@@ -6,7 +6,7 @@ import { Reveal } from "@/components/Reveal";
 import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "About — Adigun - Premium Agency & Portfolio",
+  title: "About — Shola - Premium Agency & Portfolio",
 };
 
 export default function AboutPage() {
@@ -31,7 +31,7 @@ export default function AboutPage() {
         <section className="pt-12 pb-10 min-[1200px]:pt-[88px] min-[1200px]:pb-16">
           <ParallaxImage
             src="/images/iHPJATur5mm72TyDPTFWxiejU2E.png"
-            alt="Adigun editorial portrait"
+            alt="Shola editorial portrait"
             heightClass="h-[380px] min-[810px]:h-[480px] min-[1200px]:h-[540px]"
           />
         </section>
@@ -53,7 +53,7 @@ export default function AboutPage() {
 
             <div className="w-full min-[810px]:w-[55%] flex flex-col gap-12">
               <h3 className="type-h3 leading-[1em]">
-                Adigun is a multidisciplinary designer focused on creating work that is both clear and considered. His practice blends art direction, graphic design, and digital design, with an emphasis on thoughtful and solid execution, attention to detail, beautiful designs.
+                Shola is a multidisciplinary designer focused on creating work that is both clear and considered. His practice blends art direction, graphic design, and digital design, with an emphasis on thoughtful and solid execution, attention to detail, beautiful designs.
               </h3>
               <h3 className="type-h3 leading-[1em]">
                 His approach is rooted in simplicity and purpose—shaping ideas into refined outcomes that communicate effectively and stand the test of time. Purposeful design only.

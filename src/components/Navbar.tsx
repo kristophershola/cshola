@@ -42,7 +42,7 @@ export function Navbar() {
             onClick={() => setMobileOpen(false)}
             className="type-brand select-none hover:!text-black/50 transition-colors duration-150"
           >
-            ADIGUN©
+            SHOLA©
           </Link>
 
           {/* Desktop / Tablet Nav (>= 810px): #000 default -> rgba(0,0,0,0.5) on hover */}

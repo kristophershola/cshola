@@ -4,7 +4,7 @@ import { ProjectCard } from "@/components/ProjectCard";
 import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Work — Adigun - Premium Agency & Portfolio",
+  title: "Work — Shola - Premium Agency & Portfolio",
 };
 
 export default function ProjectsPage() {
