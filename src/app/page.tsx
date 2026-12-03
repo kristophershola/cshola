@@ -13,18 +13,20 @@ export default function HomePage() {
   return (
     <div className="w-full bg-white">
       {/* 1. HERO SECTION */}
-      <HeroImageTrail>
-        <section className="site-container px-6 pt-[160px] pb-6 min-[810px]:px-10 min-[810px]:pt-[160px] min-[810px]:pb-10 min-[1200px]:px-12 min-[1200px]:pt-0 min-[1200px]:pb-12">
+      <section className="site-container px-6 pt-[160px] pb-6 min-[810px]:px-10 min-[810px]:pt-[160px] min-[810px]:pb-10 min-[1200px]:px-12 min-[1200px]:pt-0 min-[1200px]:pb-12">
+        <HeroImageTrail>
           {/* Single-block Hero Title & Sub entry animation matching Framer appear-id="z0qpl5" */}
           <motion.div
             initial={{ opacity: 0.001, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ type: "spring", stiffness: 130, damping: 22, mass: 0.9 }}
             style={{ willChange: "transform" }}
-            className="relative z-[3] flex flex-col items-center justify-center text-center min-[1200px]:min-h-[70vh] gap-6"
+            className="relative z-[1] flex flex-col items-center justify-center text-center min-[1200px]:min-h-[70vh] gap-6"
           >
             <h1 className="type-h1 text-center">
-              SHOLA©
+              ADIGUN
+              <br />
+              DAVID©
             </h1>
 
             <p className="type-meta text-center uppercase">
@@ -35,18 +37,18 @@ export default function HomePage() {
               AVAILABLE WORLDWIDE
             </p>
           </motion.div>
+        </HeroImageTrail>
 
-          {/* Full-width rounded Hero portrait with Framer ParallaxImage_prod (inset: -25% 0%, ±151.5px) */}
-          <div className="relative z-[1] mt-12 min-[1200px]:mt-4 w-full">
-            <ParallaxImage
-              src="/images/BTQpZt0GQxcasBQOg220Aah6dk.png"
-              alt="Shola portrait in blue puffer and white sunglasses"
-              heightClass="h-[520px] min-[810px]:h-[640px] min-[1200px]:h-[742px]"
-              className="bg-[#0a66e6]"
-            />
-          </div>
-        </section>
-      </HeroImageTrail>
+        {/* Full-width rounded Hero portrait with Framer ParallaxImage_prod (inset: -25% 0%, ±151.5px) */}
+        <div className="relative z-[1] mt-12 min-[1200px]:mt-4 w-full">
+          <ParallaxImage
+            src="/images/BTQpZt0GQxcasBQOg220Aah6dk.png"
+            alt="Adigun David portrait in blue puffer and white sunglasses"
+            heightClass="h-[520px] min-[810px]:h-[640px] min-[1200px]:h-[742px]"
+            className="bg-[#0a66e6]"
+          />
+        </div>
+      </section>
 
       {/* 2. SELECTED WORKS HEADER */}
       <section className="site-container px-6 pt-20 pb-8 min-[810px]:px-10 min-[1200px]:px-12 min-[1200px]:pt-24 min-[1200px]:pb-12 border-b border-black/10">
