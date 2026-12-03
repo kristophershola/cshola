@@ -44,7 +44,7 @@ export function Navbar() {
             onClick={() => setMobileOpen(false)}
             className="type-brand select-none hover:opacity-70 transition-opacity"
           >
-            ADIGUN©
+            SHOLA©
           </Link>
 
           {/* Desktop / Tablet Nav (>= 810px) */}
