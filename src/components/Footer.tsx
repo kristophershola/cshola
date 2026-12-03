@@ -60,9 +60,9 @@ export function Footer({ showHeadlineCta = true }: FooterProps) {
           {/* Left: Brand & Copyright */}
           <div className="flex flex-col gap-8 min-[810px]:gap-12">
             <h2 className="type-h2 leading-[0.95em]">
-              ADIGUN
+              CHRISTOPHER
               <br />
-              DAVID©
+              SHOLA©
             </h2>
             <p className="type-nav">47 © 2026</p>
           </div>
