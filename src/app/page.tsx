@@ -15,11 +15,15 @@ export default function HomePage() {
       {/* 1. HERO SECTION */}
       <section className="site-container px-6 pt-[160px] pb-6 min-[810px]:px-10 min-[810px]:pt-[160px] min-[810px]:pb-10 min-[1200px]:px-12 min-[1200px]:pt-0 min-[1200px]:pb-12">
         <HeroImageTrail>
-          {/* Single-block Hero Title & Sub entry animation matching Framer appear-id="z0qpl5" */}
+          {/* Single-block Hero Title & Sub entry animation matching Framer appear-id="z0qpl5" (175px slide-up, ~1.15s silky ease) */}
           <motion.div
-            initial={{ opacity: 0.001, y: 24 }}
+            initial={{ opacity: 0.001, y: 175 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ type: "spring", stiffness: 130, damping: 22, mass: 0.9 }}
+            transition={{
+              duration: 1.15,
+              delay: 0.1,
+              ease: [0.44, 0, 0.15, 1],
+            }}
             style={{ willChange: "transform" }}
             className="relative z-[1] flex flex-col items-center justify-center text-center min-[1200px]:min-h-[70vh] gap-6"
           >
