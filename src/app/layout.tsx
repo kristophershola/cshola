@@ -4,7 +4,7 @@ import { Navbar } from "@/components/Navbar";
 import { CustomCursor } from "@/components/CustomCursor";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://adigun.vercel.app"),
+  metadataBase: new URL("https://cshola.vercel.app"),
   title: "Adigun - Premium Agency & Portfolio",
   description:
     "Adigun, a premium agency framer template, is a perfect fit for designers, freelancers, agencies, and photographers.",
