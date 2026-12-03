@@ -28,9 +28,7 @@ export default function HomePage() {
             className="relative z-[1] flex flex-col items-center justify-center text-center min-[1200px]:min-h-[70vh] gap-6"
           >
             <h1 className="type-h1 text-center">
-              ADIGUN
-              <br />
-              DAVID©
+              SHOLA©
             </h1>
 
             <p className="type-meta text-center uppercase">
@@ -47,7 +45,7 @@ export default function HomePage() {
         <div className="relative z-[1] mt-12 min-[1200px]:mt-4 w-full">
           <ParallaxImage
             src="/images/BTQpZt0GQxcasBQOg220Aah6dk.png"
-            alt="Adigun David portrait in blue puffer and white sunglasses"
+            alt="Shola portrait in blue puffer and white sunglasses"
             heightClass="h-[520px] min-[810px]:h-[640px] min-[1200px]:h-[742px]"
             className="bg-[#0a66e6]"
           />
