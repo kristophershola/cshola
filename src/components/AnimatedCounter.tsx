@@ -10,6 +10,10 @@ interface AnimatedCounterProps {
   decimals?: number;
 }
 
+/**
+ * Matches Framer's /about stat counter:
+ * 90px desktop / 64px mobile, Inter Display, weight 600, letter-spacing -0.07em, color #000
+ */
 export function AnimatedCounter({
   value,
   prefix = "",
@@ -35,7 +39,14 @@ export function AnimatedCounter({
   }, [inView, value, prefix, suffix, decimals]);
 
   return (
-    <span ref={ref} className="type-h1 tabular-nums">
+    <span
+      ref={ref}
+      className="tabular-nums text-[64px] min-[1200px]:text-[90px] font-semibold leading-[1.05em] tracking-[-0.07em] text-black"
+      style={{
+        fontFamily: '"Inter Display", sans-serif',
+        fontFeatureSettings: '"blwf" on, "cv03" on, "cv04" on, "cv09" on, "cv11" on',
+      }}
+    >
       {display}
     </span>
   );

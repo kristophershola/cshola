@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "motion/react";
 
 const NAV_LINKS = [
@@ -12,7 +11,6 @@ const NAV_LINKS = [
 ];
 
 export function Navbar() {
-  const pathname = usePathname();
   const [hidden, setHidden] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const { scrollY } = useScroll();
@@ -42,30 +40,22 @@ export function Navbar() {
           <Link
             href="/"
             onClick={() => setMobileOpen(false)}
-            className="type-brand select-none hover:opacity-70 transition-opacity"
+            className="type-brand select-none hover:!text-black/50 transition-colors duration-150"
           >
-            SHOLA©
+            ADIGUN©
           </Link>
 
-          {/* Desktop / Tablet Nav (>= 810px) */}
-          <nav className="hidden min-[810px]:flex items-center gap-8" aria-label="Main navigation">
-            {NAV_LINKS.map((item) => {
-              const isActive =
-                pathname === item.href ||
-                (item.href === "/projects" && pathname.startsWith("/projects-detail"));
-              return (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className="type-nav"
-                  style={{
-                    color: isActive ? "rgba(0, 0, 0, 0.5)" : "#000000",
-                  }}
-                >
-                  {item.label}
-                </Link>
-              );
-            })}
+          {/* Desktop / Tablet Nav (>= 810px): #000 default -> rgba(0,0,0,0.5) on hover */}
+          <nav className="hidden min-[810px]:flex items-center gap-6" aria-label="Main navigation">
+            {NAV_LINKS.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="type-nav py-2 hover:!text-black/50"
+              >
+                {item.label}
+              </Link>
+            ))}
           </nav>
 
           {/* Mobile Hamburger (< 810px) */}
@@ -109,7 +99,7 @@ export function Navbar() {
                   key={item.href}
                   href={item.href}
                   onClick={() => setMobileOpen(false)}
-                  className="type-h3 text-[26px] leading-none hover:opacity-50 transition-opacity"
+                  className="type-h3 text-[26px] leading-none hover:!text-black/50 transition-colors"
                 >
                   {item.label}
                 </Link>

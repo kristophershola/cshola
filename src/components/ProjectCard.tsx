@@ -11,8 +11,9 @@ interface ProjectCardProps {
 
 /**
  * Matches Framer's .framer-C7Glb project card:
- * Pure CSS sticky positioning (top: 70px) on desktop homepage, opacity: 1 throughout,
- * no scale/blur/opacity change when covered by subsequent cards.
+ * - Pure CSS sticky positioning (top: 70px) across all viewports when sticky=true
+ * - Image scales to 1.05 on hover (clipped inside overflow-hidden)
+ * - Footer padding: 40px 16px 24px, gap: 8px
  */
 export function ProjectCard({ project, sticky = false, index = 0 }: ProjectCardProps) {
   return (
@@ -34,18 +35,18 @@ export function ProjectCard({ project, sticky = false, index = 0 }: ProjectCardP
           <img
             src={project.heroImage}
             alt={project.heroAlt}
-            className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+            className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
           />
         </div>
 
         {/* Metadata footer */}
-        <div className="px-4 pt-10 pb-6 flex flex-col gap-3 bg-white">
-          <div className="type-meta flex items-center gap-3">
+        <div className="px-4 pt-10 pb-6 flex flex-col gap-2 bg-white rounded-b-[16px]">
+          <div className="type-meta flex items-center gap-2 pb-2">
             <span>{project.year}</span>
             <span>\\</span>
             <span>{project.role}</span>
           </div>
-          <h3 className="type-h3">{project.title}</h3>
+          <h3 className="type-h3 pb-2">{project.title}</h3>
         </div>
       </Link>
     </article>
